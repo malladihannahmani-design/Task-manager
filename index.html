@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">YOUR SPACE, YOUR PACE</p>
+      <h1>Task manager<span>.</span></h1>
+      <p class="subtitle">A little progress adds up. What would you like to do?</p>
+    </header>
+
+    <section class="panel" aria-label="Task list">
+      <form id="task-form" class="task-form">
+        <label class="visually-hidden" for="task-input">New task</label>
+        <input id="task-input" name="task" type="text" maxlength="160" placeholder="Add a task to your list…" autocomplete="off" required>
+        <button type="submit" class="add-button"><span aria-hidden="true">＋</span> Add task</button>
+      </form>
+
+      <div class="list-heading">
+        <h2>My tasks</h2>
+        <span id="task-count" class="count" aria-live="polite">0 left</span>
+      </div>
+      <ul id="task-list" class="task-list" aria-label="Tasks"></ul>
+      <p id="empty-state" class="empty-state">Your list is clear. Add a task to get started ✨</p>
+      <footer class="panel-footer"><span class="status-dot"></span> Saved on this device</footer>
+    </section>
+    <p class="tip">Tip: press <kbd>Enter</kbd> to add a task.</p>
+  </main>
+</body>
+</html>
